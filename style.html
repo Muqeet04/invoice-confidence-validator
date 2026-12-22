@@ -1,0 +1,29 @@
+<style>
+.stMainBlockContainer{max-width:1180px;padding:2.2rem 2rem 4rem}
+header[data-testid=stHeader]{background:transparent;height:2rem}
+.brand,.pair,.legend{display:flex;align-items:center;gap:14px}
+.brand{padding-bottom:16px;border-bottom:1px solid #d7e1e7;font-size:18px}
+.seal{background:#00766b;color:white;border-radius:12px;padding:4px 12px;font-size:26px;font-weight:700}
+.muted,.local,.tile span,.legend,.pair{font-size:13px;color:#54687d}
+.local{margin-left:auto;color:#006e61;font-weight:600}
+h1{letter-spacing:-1.4px;font-size:2.15rem!important;padding-bottom:0!important}
+h3{letter-spacing:-.4px;font-size:1.21rem!important}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 6px}
+.tile,[data-testid=stVerticalBlockBorderWrapper], [data-testid=stVerticalBlock][data-border="true"]{background:#fff}
+.tile{border:1px solid #dce4ec;padding:16px 19px;border-radius:14px;display:flex;flex-direction:column}
+.tile:last-child{background:#113447;color:white}
+.tile:last-child span{color:#bcebe2}
+.tile small{font-weight:600;font-size:14px}.tile strong{font-size:32px;letter-spacing:-1px;line-height:1.5}
+.plot{display:grid;gap:18px;margin:5px 0 22px}
+.bar{display:grid;grid-template-columns:115px 1fr 48px;gap:8px;align-items:center;font-size:14px}
+.bar b{text-align:right}
+.track{position:relative;height:13px;background:#e5ecf1;border-radius:5px}
+.track div{height:100%;border-radius:5px}
+.track i{position:absolute;top:-5px;bottom:-5px;border-left:2px dashed #47566a}
+.legend span:first-child,.eyebrow{color:#00766b}
+.legend span:last-child{color:#b83b21}
+.eyebrow{font-weight:bold;letter-spacing:1.4px;font-size:12px;margin:7px 0}
+.pair{justify-content:space-between;padding:10px 0;border-bottom:1px solid #dee6ec}
+.pair b{font-size:16px;font-variant-numeric:tabular-nums;color:#17344b}
+@media(max-width:740px){.stats{grid-template-columns:1fr 1fr;gap:6px}.tile{padding:12px}.local{display:none}.stMainBlockContainer{padding:3rem 1rem}.bar{grid-template-columns:99px 1fr 38px}.legend{flex-wrap:wrap}.brand{font-size:16px}}
+</style>
