@@ -1,0 +1,9 @@
+## String fields and descriptions
+- invoice_id — Invoice ID exactly as printed, preserving leading zeros and hyphens
+- date — Invoice date in YYYY-MM-DD format
+- total — Total due as printed, including two decimal places without currency
+- currency — Three-letter currency code
+- quantity — Quantity for Blue folder pack
+- unit_price — Unit price of Blue folder pack, two decimal places
+- line_amount — Amount for Blue folder pack, two decimal places
+- handling — Handling amount, two decimal places

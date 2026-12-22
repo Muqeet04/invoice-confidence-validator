@@ -1,0 +1,58 @@
+{
+  "date": {
+    "value": "2028-11-13",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.96
+    }
+  },
+  "total": {
+    "value": "75.95",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.93
+    }
+  },
+  "currency": {
+    "value": "USD",
+    "score": {
+      "grounding_score": 0.55,
+      "extraction_score": 0.98
+    }
+  },
+  "handling": {
+    "value": "8.70",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.94
+    }
+  },
+  "quantity": {
+    "value": "5",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.72
+    }
+  },
+  "invoice_id": {
+    "value": "OP-005",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.98
+    }
+  },
+  "unit_price": {
+    "value": "13.45",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.72
+    }
+  },
+  "line_amount": {
+    "value": "67.25",
+    "score": {
+      "grounding_score": 0.98,
+      "extraction_score": 0.74
+    }
+  }
+}
